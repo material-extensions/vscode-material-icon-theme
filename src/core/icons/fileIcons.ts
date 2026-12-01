@@ -510,6 +510,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'pdb',
         'sql',
+        'sqlnb',
         'pks',
         'pkb',
         'accdb',
