@@ -482,7 +482,7 @@
     "esbuild": "^0.28.2",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
-    "puppeteer": "^25.18.1",
+    "puppeteer": "^26.0.0",
     "svg-color-linter": "^3.1.2",
     "svgo": "^4.1.0",
     "tsx": "^4.23.15",
