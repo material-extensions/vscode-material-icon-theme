@@ -97,7 +97,8 @@ jobs:
           VERSION: ${{ steps.metadata.outputs.version }}
           BRANCH: ${{ github.ref_name }}
         run: |
-          git add package.json package-lock.json CHANGELOG.md images/*.png icons/*.svg
+          git add package.json package-lock.json CHANGELOG.md images/*.png \
+            ':(glob)icons/*.svg' ':(exclude,glob)icons/*.clone.svg'
           git commit -m "chore(release): v${VERSION}"
           git tag -a "v${VERSION}" -m "v${VERSION}"
           git push --atomic origin "HEAD:refs/heads/${BRANCH}" "refs/tags/v${VERSION}"
