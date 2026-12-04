@@ -1,5 +1,55 @@
 # Changelog
 
+## v5.41.0
+
+[compare changes](https://github.com/material-extensions/vscode-material-icon-theme/compare/v5.40.0...v5.41.0)
+
+### Enhancements
+
+- Add new icons for Otne ([#3638](https://github.com/material-extensions/vscode-material-icon-theme/pull/3638))
+- Add icon for .env.test.example ([#3657](https://github.com/material-extensions/vscode-material-icon-theme/pull/3657))
+- Add Swift folder icon ([#3655](https://github.com/material-extensions/vscode-material-icon-theme/pull/3655))
+- Replace changelogen with changelog-machine ([52e3673d](https://github.com/material-extensions/vscode-material-icon-theme/commit/52e3673d956076443c0236333cda1770d3ee3009))
+- Add cleanDist script and update precompile command ([cde670a6](https://github.com/material-extensions/vscode-material-icon-theme/commit/cde670a6d6925a34a0e863cf5700b521a4254f44))
+- Add Bruno folder icon ([#3658](https://github.com/material-extensions/vscode-material-icon-theme/pull/3658))
+- Add wrangler and cam ([#3665](https://github.com/material-extensions/vscode-material-icon-theme/pull/3665))
+- Add safetensors file icon ([#3674](https://github.com/material-extensions/vscode-material-icon-theme/pull/3674))
+- Add sqlnb file extension to database icon ([#3678](https://github.com/material-extensions/vscode-material-icon-theme/pull/3678))
+
+### Fixes
+
+- Security vulnerabilities ([e8982b88](https://github.com/material-extensions/vscode-material-icon-theme/commit/e8982b88eaea91f3955cd42ca4b564275fbd9c6a))
+- Enable Angular filenames independently of icon packs ([ced21b9b](https://github.com/material-extensions/vscode-material-icon-theme/commit/ced21b9b5241c1efa502a8c46ec7363a690a7058))
+- Update package dependencies ([8e461d1e](https://github.com/material-extensions/vscode-material-icon-theme/commit/8e461d1e48b0e66f1927d074e58f09135933dd39))
+- Audit findings ([05e72024](https://github.com/material-extensions/vscode-material-icon-theme/commit/05e72024c36bf01f3347144be0384d3a1a133318))
+- Update release.yml ([9d28a1af](https://github.com/material-extensions/vscode-material-icon-theme/commit/9d28a1af2c69c634a80bbdca68ad4c12b9196a35))
+- Exclude ignored clone icons in release ([61fa70b5](https://github.com/material-extensions/vscode-material-icon-theme/commit/61fa70b5d4199aeb845425cb54986f200d94724a))
+
+### Refactors
+
+- Improve code smells ([3bf5135d](https://github.com/material-extensions/vscode-material-icon-theme/commit/3bf5135d7cb7c41ffcd1c60c5f6afdb6c6e6cc41))
+
+### CI
+
+- Use trusted publishing for VS Code Marketplace ([3929c548](https://github.com/material-extensions/vscode-material-icon-theme/commit/3929c5487ca03352f31cfba675b367448449094d))
+
+### Chores
+
+- **deps:** Update dependency node to v26 ([#3651](https://github.com/material-extensions/vscode-material-icon-theme/pull/3651))
+- **deps:** Update actions/create-github-app-token action to v3.4.0 ([#3664](https://github.com/material-extensions/vscode-material-icon-theme/pull/3664))
+
+### Contributors
+
+- BeanFlame ([@beanflame](https://github.com/beanflame))
+- Muhammadrizo ([@muhammadrizo-y](https://github.com/muhammadrizo-y))
+- Paul Berg ([@PaulRBerg](https://github.com/PaulRBerg))
+- Philipp Hartenfeller ([@phartenfeller](https://github.com/phartenfeller))
+- Philipp Kief ([@PKief](https://github.com/PKief))
+- Raphaël Balet ([@rbalet](https://github.com/rbalet))
+- Shiva Poudel ([@shivapoudel](https://github.com/shivapoudel))
+- Vinicius C ([@ViniDevBR](https://github.com/ViniDevBR))
+- renovate\[bot\] ([@renovate\[bot\]](https://github.com/apps/renovate))
+
 ## v5.40.0
 
 [compare changes](https://github.com/material-extensions/vscode-material-icon-theme/compare/v5.39.0...v5.40.0)
