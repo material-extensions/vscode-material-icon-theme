@@ -27,6 +27,7 @@ export const languageIcons: LanguageIcon[] = [
   { name: 'razor', ids: ['razor', 'aspnetcorerazor'] },
   { name: 'python', ids: ['python'] },
   { name: 'mojo', ids: ['mojo'] },
+  { name: 'blyx', ids: ['blyx'] },
   { name: 'javascript', ids: ['javascript'] },
   { name: 'typescript', ids: ['typescript', 'ets'] },
   { name: 'scala', ids: ['scala'] },
