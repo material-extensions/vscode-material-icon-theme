@@ -1444,6 +1444,10 @@ export const folderIcons: FolderTheme[] = [
         folderNames: ['redis', 'redis-db', 'redislabs'],
         clone: { base: 'folder-database', color: '#EF5350' },
       },
+      {
+        name: 'folder-lighthouse',
+        folderNames: ['lighthouse', 'lighthouseci'],
+      },
     ],
   },
   {
