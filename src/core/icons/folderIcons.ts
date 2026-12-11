@@ -1446,13 +1446,8 @@ export const folderIcons: FolderTheme[] = [
       },
       {
         name: 'folder-engine',
-        folderNames: [
-          'engine',
-          'engines',
-          'parser',
-          'parsers',
-        ],
-      }
+        folderNames: ['engine', 'engines', 'parser', 'parsers'],
+      },
     ],
   },
   {
