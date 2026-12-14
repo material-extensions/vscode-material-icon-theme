@@ -77,6 +77,7 @@ export const folderIcons: FolderTheme[] = [
           'screengrabs',
           'pic',
           'pics',
+          'pix',
           'picture',
           'pictures',
           'photo',
