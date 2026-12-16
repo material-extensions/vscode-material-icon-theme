@@ -12,6 +12,7 @@ export enum IconPack {
   Vue = 'vue',
   Vuex = 'vue_vuex',
   Bashly = 'bashly',
+  OpenHab = 'openhab',
 }
 
 export type IconPackValue = `${IconPack}` | '';
