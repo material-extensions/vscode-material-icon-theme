@@ -492,7 +492,7 @@ This will result in the following:
 
 This project offers translations into different languages. If you notice an error here, please help to fix it. You can do this as follows:
 
-- Create or edit the translations in the `src/i18n` directory.
+- Create or edit the translations in the `src/core/i18n` directory.
 - Create or edit the `package.nls.*.json` files in the root folder
 
 ## Debug extension locally
