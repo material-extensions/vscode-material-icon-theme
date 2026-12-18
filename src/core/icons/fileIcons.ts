@@ -35,7 +35,6 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'md',
         'markdown',
-        'rst',
         'copilotmd',
         'litcoffee',
         'markdn',
@@ -73,7 +72,6 @@ export const fileIcons: FileIcons = {
         '.jscsrc',
         '.jshintrc',
         'composer.lock',
-        '.jsbeautifyrc',
         '.esformatter',
         'cdp.pid',
         '.whitesource',
@@ -3820,5 +3818,9 @@ export const fileIcons: FileIcons = {
       name: 'peg',
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
     },
+    {
+      name: 'restructuredtext',
+      fileExtensions: ['rst'],
+    }
   ]),
 };
