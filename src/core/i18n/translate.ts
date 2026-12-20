@@ -21,6 +21,7 @@ const translationLoaders: Record<
   'pt-br': () => import('./translations/lang-pt-br'),
   'pt-pt': () => import('./translations/lang-pt-pt'),
   ru: () => import('./translations/lang-ru'),
+  'ta-in': () => import('./translations/lang-ta-in'),
   uk: () => import('./translations/lang-uk'),
   'zh-cn': () => import('./translations/lang-zh-cn'),
   'zh-tw': () => import('./translations/lang-zh-tw'),
