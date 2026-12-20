@@ -3590,6 +3590,7 @@ export const fileIcons: FileIcons = {
     {
       name: 'wrangler',
       fileNames: [
+        'cloudflare.config.ts',
         'wrangler.toml',
         'wrangler.json',
         'wrangler.jsonc',
