@@ -510,6 +510,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'pdb',
         'sql',
+        'sqlnb',
         'pks',
         'pkb',
         'accdb',
@@ -1342,6 +1343,7 @@ export const fileIcons: FileIcons = {
     { name: 'ocaml', fileExtensions: ['ml', 'mli', 'cmx'] },
     { name: 'odin', fileExtensions: ['odin'] },
     { name: 'onnx', fileExtensions: ['onnx'] },
+    { name: 'safetensors', fileExtensions: ['safetensors'] },
     {
       name: 'javascript-map',
       fileExtensions: ['js.map', 'mjs.map', 'cjs.map'],
