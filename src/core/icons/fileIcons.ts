@@ -3587,10 +3587,10 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
       fileNames: [
-        'cloudflare.config.ts',
         'wrangler.toml',
         'wrangler.json',
         'wrangler.jsonc',
