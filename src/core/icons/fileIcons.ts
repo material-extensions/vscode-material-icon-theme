@@ -510,6 +510,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'pdb',
         'sql',
+        'sqlnb',
         'pks',
         'pkb',
         'accdb',
@@ -1343,6 +1344,7 @@ export const fileIcons: FileIcons = {
     { name: 'ocaml', fileExtensions: ['ml', 'mli', 'cmx'] },
     { name: 'odin', fileExtensions: ['odin'] },
     { name: 'onnx', fileExtensions: ['onnx'] },
+    { name: 'safetensors', fileExtensions: ['safetensors'] },
     {
       name: 'javascript-map',
       fileExtensions: ['js.map', 'mjs.map', 'cjs.map'],
@@ -1414,13 +1416,16 @@ export const fileIcons: FileIcons = {
     },
     {
       name: 'angular',
-      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       fileNames: [
         'angular-cli.json',
         '.angular-cli.json',
         'angular.json',
         'ng-package.json',
       ],
+    },
+    {
+      name: 'angular',
+      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       enabledFor: [IconPack.Angular, IconPack.Ngrx],
     },
     {
@@ -3583,9 +3588,15 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
-      fileNames: ['wrangler.toml', 'wrangler.json', 'wrangler.jsonc'],
+      fileNames: [
+        'wrangler.toml',
+        'wrangler.json',
+        'wrangler.jsonc',
+        '.wranglerignore',
+      ],
     },
     { name: 'epub', fileExtensions: ['epub'] },
     { name: 'regedit', fileExtensions: ['reg'] },

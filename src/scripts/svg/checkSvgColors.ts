@@ -1,7 +1,8 @@
-import { execFile } from 'node:child_process';
+import { exec, execFile } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { promisify } from 'node:util';
 
+const execAsync = promisify(exec);
 const execFileAsync = promisify(execFile);
 
 /**
@@ -27,12 +28,11 @@ const checkColors = async () => {
 
     if (svgFiles.length > 0) {
       try {
-        const { stdout: linterOutput } = await execFileAsync('npx', [
-          'svg-color-linter',
-          '--config',
-          'material-colors.yml',
-          ...svgFiles,
-        ]);
+        const { stdout: linterOutput } = await execAsync(
+          `npx svg-color-linter --config material-colors.yml ${svgFiles
+            .map((file) => `"${file}"`)
+            .join(' ')}`
+        );
         console.log('Colors check output:\n\n', linterOutput);
       } catch (error: unknown) {
         // execFile rejects on non-zero exit code
