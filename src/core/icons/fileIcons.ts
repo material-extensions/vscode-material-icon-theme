@@ -3821,7 +3821,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
     },
     { name: 'mediawiki',
-      fileExtensions: ['mediawiki', 'mw', 'wikitext', 'wt', 'wiki']
+      fileExtensions: ['mediawiki', 'wikitext']
     },
   ]),
 };
