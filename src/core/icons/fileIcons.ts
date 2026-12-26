@@ -1355,6 +1355,18 @@ export const fileIcons: FileIcons = {
       fileNames: ['security.md', 'security.txt', 'security'],
     },
     {
+      name: 'support',
+      fileNames: ['support.md', 'support.txt', 'support'],
+    },
+    {
+      name: 'accessibility',
+      fileNames: ['accessibility.md', 'accessibility.txt', 'accessibility'],
+    },
+    {
+      name: 'vulnerability-report',
+      fileNames: ['vulnerability_report.yml', 'vulnerability_report.yaml'],
+    },
+    {
       name: 'handlebars',
       fileExtensions: ['hbs', 'mustache', 'handlebars', 'hjs'],
     },
