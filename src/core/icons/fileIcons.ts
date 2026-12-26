@@ -1841,6 +1841,41 @@ export const fileIcons: FileIcons = {
       ],
     },
     {
+      name: 'disclaimer',
+      fileNames: [
+        'disclaimer.md',
+        'disclaimer.rst',
+        'disclaimer.txt',
+        'disclaimer',
+      ],
+    },
+    {
+      name: 'notice',
+      fileNames: ['notice.md', 'notice.rst', 'notice.txt', 'notice'],
+    },
+    {
+      name: 'trademarks',
+      fileNames: [
+        'trademark.md',
+        'trademark.rst',
+        'trademark.txt',
+        'trademark',
+        'trademarks.md',
+        'trademarks.rst',
+        'trademarks.txt',
+        'trademarks',
+      ],
+    },
+    {
+      name: 'governance',
+      fileNames: [
+        'governance.md',
+        'governance.rst',
+        'governance.txt',
+        'governance',
+      ],
+    },
+    {
       name: 'credits',
       fileNames: ['credits.md', 'credits.rst', 'credits.txt', 'credits'],
     },
