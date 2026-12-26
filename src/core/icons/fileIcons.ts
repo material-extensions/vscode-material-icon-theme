@@ -2663,6 +2663,7 @@ export const fileIcons: FileIcons = {
       fileNames: ['nuget.config', '.nuspec', 'nuget.exe'],
       fileExtensions: ['nupkg', 'nuspec'],
     },
+    { name: 'binlog', fileExtensions: ['binlog'] },
     { name: 'command', fileExtensions: ['command'] },
     {
       name: 'stryker',
