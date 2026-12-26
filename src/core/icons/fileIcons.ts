@@ -3825,5 +3825,9 @@ export const fileIcons: FileIcons = {
       name: 'mediawiki',
       fileExtensions: ['mediawiki', 'wikitext'],
     },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
+    },
   ]),
 };
