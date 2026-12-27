@@ -3829,8 +3829,9 @@ export const fileIcons: FileIcons = {
       name: 'blood',
       fileExtensions: ['blood'],
     },
-    { name: 'hosc', 
-      fileExtensions: ['hosc']
+    {
+      name: 'hosc',
+      fileExtensions: ['hosc'],
     },
   ]),
 };
