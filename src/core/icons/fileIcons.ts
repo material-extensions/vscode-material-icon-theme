@@ -937,6 +937,7 @@ export const fileIcons: FileIcons = {
         '.xcode-version',
       ],
     },
+    { name: 'xcode', fileExtensions: ['pbxproj', 'xcproj'] },
     { name: 'arduino', fileExtensions: ['ino'] },
     {
       name: 'docker',
