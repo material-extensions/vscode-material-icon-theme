@@ -24,10 +24,10 @@ jobs:
 
     steps:
       - name: ✅ Use App Token for the Bot which is allowed to create releases
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         id: app-token
         with:
-          app-id: ${{ vars.BOT_APP_ID }}
+          client-id: ${{ vars.BOT_CLIENT_ID }}
           private-key: ${{ secrets.BOT_PRIVATE_KEY }}
 
       - name: 📥 Checkout
@@ -40,7 +40,7 @@ jobs:
           ref: ${{ github.ref_name }}
 
       - name: 🔧 Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: '.node-version'
           cache: 'npm'
@@ -97,7 +97,8 @@ jobs:
           VERSION: ${{ steps.metadata.outputs.version }}
           BRANCH: ${{ github.ref_name }}
         run: |
-          git add package.json package-lock.json CHANGELOG.md images/*.png icons/*.svg
+          git add package.json package-lock.json CHANGELOG.md images/*.png \
+            ':(glob)icons/*.svg' ':(exclude,glob)icons/*.clone.svg'
           git commit -m "chore(release): v${VERSION}"
           git tag -a "v${VERSION}" -m "v${VERSION}"
           git push --atomic origin "HEAD:refs/heads/${BRANCH}" "refs/tags/v${VERSION}"
@@ -126,7 +127,7 @@ jobs:
           name: vsix
 
       - name: 🌐 Publish to Open VSX Registry
-        uses: HaaLeo/publish-vscode-extension@1b8df468b849f76a143b8c18bf0ffa2075398d12 # v2.1.0
+        uses: HaaLeo/publish-vscode-extension@f72f8a435f000ee1119a21d8344a492cb3f116e7 # v2.2.0
         with:
           pat: ${{ secrets.OPEN_VSX_TOKEN }}
           extensionFile: ${{ needs.release.outputs.extension-file }}
@@ -146,7 +147,7 @@ jobs:
           ref: v${{ needs.release.outputs.version }}
 
       - name: 🔧 Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: '.node-version'
           cache: 'npm'
@@ -179,7 +180,7 @@ jobs:
           ref: v${{ needs.release.outputs.version }}
 
       - name: 🔧 Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: '.node-version'
           registry-url: 'https://registry.npmjs.org'
