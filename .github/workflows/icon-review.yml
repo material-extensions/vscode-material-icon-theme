@@ -78,8 +78,8 @@ jobs:
           if-no-files-found: error
           retention-days: 1
 
-  publish-with-secrets:
-    name: Publish preview with secrets
+  publish-preview:
+    name: Publish preview
     needs: render-untrusted-icons
     if: needs.render-untrusted-icons.outputs.svg_files_count != '0'
 
@@ -87,6 +87,7 @@ jobs:
     timeout-minutes: 5
 
     permissions:
+      contents: write
       pull-requests: write
 
     steps:
@@ -95,25 +96,28 @@ jobs:
         with:
           name: preview
 
-      - name: ⬆️ Upload PNG
+      - name: ⬆️ Commit preview to branch
         id: upload
         env:
-          IMAGE_UPLOAD: ${{ secrets.IMAGE_UPLOAD }}
+          GH_TOKEN: ${{ github.token }}
+          PREVIEW_BRANCH: icon-previews
+          PREVIEW_FILE: pr-${{ github.event.pull_request.number }}-${{ github.run_id }}-${{ github.run_attempt }}.png
         run: |
-          status=$(curl --silent --show-error --max-time 60 --max-filesize 1000000 \
-            --output response.json --write-out '%{http_code} %{redirect_url}' \
-            --form "key=$IMAGE_UPLOAD" \
-            --form 'action=upload' \
-            --form 'format=json' \
-            --form 'source=@preview.png' \
-            https://freeimage.host/api/1/upload)
-          echo "HTTP $status"
-          IMAGE_URL=$(jq -er '.image.url' response.json)
-          if [[ ! $IMAGE_URL =~ ^https://iili\.io/[A-Za-z0-9._-]+$ ]]; then
-            echo "::error::The image host returned an unexpected URL."
-            exit 1
-          fi
-          echo "image_url=$IMAGE_URL" >> "$GITHUB_OUTPUT"
+          base64 --wrap=0 preview.png > preview.base64
+          jq --null-input --rawfile content preview.base64 --arg branch "$PREVIEW_BRANCH" --arg message "Add $PREVIEW_FILE" \
+            '{message: $message, branch: $branch, content: $content}' > request.json
+
+          commit_preview() {
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$PREVIEW_FILE" --input request.json --jq '.commit.sha'
+          }
+
+          for seconds_until_retry in 2 5 10; do
+            if commit_sha=$(commit_preview); then break; fi
+            sleep "$seconds_until_retry"
+          done
+          [[ $commit_sha =~ ^[0-9a-f]{40}$ ]] || commit_sha=$(commit_preview)
+
+          echo "image_url=https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$commit_sha/$PREVIEW_FILE" >> "$GITHUB_OUTPUT"
 
       - name: 📃 Generate text
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
