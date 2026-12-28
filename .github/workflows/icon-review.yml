@@ -15,14 +15,21 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: ✍️ Post preview link
+      - name: ✍️ Post preview link once
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
+          preview_url="https://material-extensions.github.io/svg-pixel-preview/?repo=$GH_REPO&pr=$PR_NUMBER"
+          comments=$(gh pr view "$PR_NUMBER" --json comments --jq '.comments[].body')
+
+          if [[ $comments == *"$preview_url"* ]]; then
+            exit 0
+          fi
+
           gh pr comment "$PR_NUMBER" --body "## Preview
 
-          Thank you for creating a pull request. Check your icons with our [**Pixel Perfect Checker**](https://material-extensions.github.io/svg-pixel-preview/?repo=$GH_REPO&pr=$PR_NUMBER).
+          Thank you for creating a pull request. Check your icons with our [**Pixel Perfect Checker**]($preview_url).
 
           You can find more information on how to contribute in the [contribution guidelines](https://github.com/$GH_REPO/blob/main/CONTRIBUTING.md)."
