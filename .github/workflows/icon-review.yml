@@ -27,8 +27,8 @@ jobs:
             exit 0
           fi
 
-          gh pr comment "$PR_NUMBER" --body "## Preview
+          gh pr comment "$PR_NUMBER" --body "Thanks for your contribution! 🎉
 
-          Thank you for creating a pull request. Check your icons with our [**Pixel Perfect Checker**]($preview_url).
+          **[Preview your icons]($preview_url)** to see how they look at 16px on dark and light themes. Please check that the edges are sharp and the shapes are easy to recognize.
 
-          You can find more information on how to contribute in the [contribution guidelines](https://github.com/$GH_REPO/blob/main/CONTRIBUTING.md)."
+          See the [contribution guidelines](https://github.com/$GH_REPO/blob/main/CONTRIBUTING.md) for more."
