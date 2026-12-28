@@ -3823,7 +3823,7 @@ export const fileIcons: FileIcons = {
     },
     {
       name: 'js-beautify',
-      fileNames: ['.jsbeautifyrc'],
+      fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
     },
     {
       name: 'mediawiki',
