@@ -65,7 +65,7 @@ jobs:
           if (( ${#files[@]} == 0 )); then
             echo "No new or changed icons."
           else
-            npx --yes svg-icon-review@3.0.1 --noSandbox --bigIcon "${files[@]}"
+            npx --yes svg-icon-review@3.0.2 --noSandbox --bigIcon "${files[@]}"
           fi
           echo "svg_files_count=${#files[@]}" >> "$GITHUB_OUTPUT"
 
