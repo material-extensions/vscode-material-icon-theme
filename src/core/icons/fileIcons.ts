@@ -73,7 +73,6 @@ export const fileIcons: FileIcons = {
         '.jscsrc',
         '.jshintrc',
         'composer.lock',
-        '.jsbeautifyrc',
         '.esformatter',
         'cdp.pid',
         '.whitesource',
@@ -3856,6 +3855,10 @@ export const fileIcons: FileIcons = {
     {
       name: 'peg',
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
+    },
+    {
+      name: 'js-beautify',
+      fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
     },
     {
       name: 'mediawiki',
