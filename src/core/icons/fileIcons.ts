@@ -3822,6 +3822,10 @@ export const fileIcons: FileIcons = {
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
     },
     {
+      name: 'typeorm',
+      fileNames: ['ormconfig.json', 'ormconfig.js', 'ormconfig.ts'],
+    },
+    {
       name: 'mediawiki',
       fileExtensions: ['mediawiki', 'wikitext'],
     },
