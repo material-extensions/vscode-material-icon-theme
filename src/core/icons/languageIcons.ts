@@ -213,4 +213,6 @@ export const languageIcons: LanguageIcon[] = [
     ids: ['instructions'],
     clone: { base: 'lib', color: 'cyan-A700' },
   },
+  { name: 'mediawiki', ids: ['mediawiki', 'wikitext'] },
+  { name: 'blood', ids: ['blood'] },
 ];

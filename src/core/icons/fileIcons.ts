@@ -3586,6 +3586,7 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
       fileNames: [
@@ -3822,6 +3823,14 @@ export const fileIcons: FileIcons = {
     {
       name: 'js-beautify',
       fileNames: ['.jsbeautifyrc'],
-    }
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
+    },
   ]),
 };
