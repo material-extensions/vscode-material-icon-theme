@@ -3587,6 +3587,7 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
       fileNames: [
@@ -3823,6 +3824,14 @@ export const fileIcons: FileIcons = {
     {
       name: 'typeorm',
       fileNames: ['ormconfig.json', 'ormconfig.js', 'ormconfig.ts'],
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
     },
   ]),
 };
