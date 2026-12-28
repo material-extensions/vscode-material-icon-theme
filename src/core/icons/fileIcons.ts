@@ -1226,6 +1226,7 @@ export const fileIcons: FileIcons = {
       },
     },
     { name: 'rust', fileExtensions: ['rs', 'ron'] },
+    { name: 'umlet', fileExtensions: ['uxf'] },
     { name: 'raml', fileExtensions: ['raml'] },
     { name: 'xaml', fileExtensions: ['xaml'], fileNames: ['XamlStyler.json'] },
     { name: 'haskell', fileExtensions: ['hs', 'lhs'] },
@@ -3587,6 +3588,7 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
       fileNames: [
@@ -3819,6 +3821,14 @@ export const fileIcons: FileIcons = {
     {
       name: 'peg',
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
     },
   ]),
 };
