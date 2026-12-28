@@ -73,7 +73,6 @@ export const fileIcons: FileIcons = {
         '.jscsrc',
         '.jshintrc',
         'composer.lock',
-        '.jsbeautifyrc',
         '.esformatter',
         'cdp.pid',
         '.whitesource',
@@ -1226,6 +1225,7 @@ export const fileIcons: FileIcons = {
       },
     },
     { name: 'rust', fileExtensions: ['rs', 'ron'] },
+    { name: 'umlet', fileExtensions: ['uxf'] },
     { name: 'raml', fileExtensions: ['raml'] },
     { name: 'xaml', fileExtensions: ['xaml'], fileNames: ['XamlStyler.json'] },
     { name: 'haskell', fileExtensions: ['hs', 'lhs'] },
@@ -3587,6 +3587,7 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
       fileNames: [
@@ -3824,6 +3825,18 @@ export const fileIcons: FileIcons = {
       name: 'mergify',
       fileNames: ['.mergify.yml', '.mergify/config.yml', '.github/mergify.yml'],
       light: true,
+    },
+    {
+      name: 'js-beautify',
+      fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
     },
   ]),
 };
