@@ -476,7 +476,7 @@
     "@typescript/native": "npm:typescript@^7.1.2",
     "@vscode/vsce": "^4.1.1",
     "axios": "^1.23.0",
-    "changelog-machine": "2.1.0",
+    "changelog-machine": "2.1.1",
     "cheerio": "^1.2.0",
     "commitlint": "^21.3.0",
     "esbuild": "^0.28.2",
