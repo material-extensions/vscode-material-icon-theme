@@ -100,7 +100,7 @@ export const folderIcons: FolderTheme[] = [
       },
       {
         name: 'folder-javascript',
-        folderNames: ['js', 'javascript', 'javascripts', 'cjs', 'mjs'],
+        folderNames: ['js', 'javascript', 'javascripts', 'cjs', 'mjs', 'amd'],
       },
       { name: 'folder-json', folderNames: ['json', 'jsons', 'jsonc', 'jsonl'] },
       {
