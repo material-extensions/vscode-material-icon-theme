@@ -510,6 +510,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'pdb',
         'sql',
+        'sqlnb',
         'pks',
         'pkb',
         'accdb',
@@ -1226,6 +1227,7 @@ export const fileIcons: FileIcons = {
       },
     },
     { name: 'rust', fileExtensions: ['rs', 'ron'] },
+    { name: 'umlet', fileExtensions: ['uxf'] },
     { name: 'raml', fileExtensions: ['raml'] },
     { name: 'xaml', fileExtensions: ['xaml'], fileNames: ['XamlStyler.json'] },
     { name: 'haskell', fileExtensions: ['hs', 'lhs'] },
@@ -1343,6 +1345,7 @@ export const fileIcons: FileIcons = {
     { name: 'ocaml', fileExtensions: ['ml', 'mli', 'cmx'] },
     { name: 'odin', fileExtensions: ['odin'] },
     { name: 'onnx', fileExtensions: ['onnx'] },
+    { name: 'safetensors', fileExtensions: ['safetensors'] },
     {
       name: 'javascript-map',
       fileExtensions: ['js.map', 'mjs.map', 'cjs.map'],
@@ -1414,13 +1417,16 @@ export const fileIcons: FileIcons = {
     },
     {
       name: 'angular',
-      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       fileNames: [
         'angular-cli.json',
         '.angular-cli.json',
         'angular.json',
         'ng-package.json',
       ],
+    },
+    {
+      name: 'angular',
+      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       enabledFor: [IconPack.Angular, IconPack.Ngrx],
     },
     {
@@ -1774,6 +1780,7 @@ export const fileIcons: FileIcons = {
         '.env.stg.local',
         '.env.staging.local',
         '.env.test.local',
+        '.env.test.example',
         '.env.uat',
         '.vars',
         '.dev.vars',
@@ -3582,9 +3589,15 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
-      fileNames: ['wrangler.toml', 'wrangler.json', 'wrangler.jsonc'],
+      fileNames: [
+        'wrangler.toml',
+        'wrangler.json',
+        'wrangler.jsonc',
+        '.wranglerignore',
+      ],
     },
     { name: 'epub', fileExtensions: ['epub'] },
     { name: 'regedit', fileExtensions: ['reg'] },
@@ -3809,6 +3822,14 @@ export const fileIcons: FileIcons = {
     {
       name: 'peg',
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
     },
   ]),
 };
