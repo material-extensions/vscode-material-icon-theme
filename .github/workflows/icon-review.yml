@@ -5,169 +5,30 @@ on:
     paths:
       - "icons/*.svg"
 
-permissions: {}
+permissions:
+  pull-requests: write
 
 jobs:
-  render-untrusted-icons:
-    name: Render untrusted icons
-
+  link-pixel-preview:
+    name: Link pixel preview
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    permissions:
-      contents: read
-
-    outputs:
-      svg_files_count: ${{ steps.review.outputs.svg_files_count }}
 
     steps:
-      - name: 📥 Checkout Fork
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          path: fork
-          allow-unsafe-pr-checkout: true
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            icons/
-
-      - name: 📥 Checkout Original
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          path: main
-          persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            icons/
-
-      - name: 🔧 Setup Node.js
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: '26'
-          package-manager-cache: false
-
-      - name: 🔍 Review SVG files
-        id: review
-        working-directory: main
-        run: |
-          files=()
-          while IFS= read -r -d '' file; do
-            [[ $file == ../fork/icons/*.svg ]] || continue
-            if [[ ! $file =~ ^\.\./fork/icons/[A-Za-z0-9._-]+\.svg$ || -L $file ]]; then
-              echo "::error::Icons must be regular files named with letters, digits, '.', '_' or '-' only."
-              exit 1
-            fi
-            files+=("$file")
-          done < <(git diff --no-index --diff-filter=ACMRTUX --name-only -z ../main ../fork)
-
-          if (( ${#files[@]} == 0 )); then
-            echo "No new or changed icons."
-          else
-            npx --yes svg-icon-review@3.0.2 --noSandbox --bigIcon "${files[@]}"
-          fi
-          echo "svg_files_count=${#files[@]}" >> "$GITHUB_OUTPUT"
-
-      - name: 📤 Store preview
-        if: steps.review.outputs.svg_files_count != '0'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: preview
-          path: main/preview.png
-          if-no-files-found: error
-          retention-days: 1
-
-  publish-preview:
-    name: Publish preview
-    needs: render-untrusted-icons
-    if: needs.render-untrusted-icons.outputs.svg_files_count != '0'
-
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-
-    permissions:
-      contents: write
-      pull-requests: write
-
-    steps:
-      - name: 📥 Download preview
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: preview
-
-      - name: ⬆️ Commit preview to branch
-        id: upload
+      - name: ✍️ Post preview link once
         env:
           GH_TOKEN: ${{ github.token }}
-          PREVIEW_BRANCH: icon-previews
-          PREVIEW_FILE: pr-${{ github.event.pull_request.number }}-${{ github.run_id }}-${{ github.run_attempt }}.png
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
-          base64 --wrap=0 preview.png > preview.base64
-          jq --null-input --rawfile content preview.base64 --arg branch "$PREVIEW_BRANCH" --arg message "Add $PREVIEW_FILE" \
-            '{message: $message, branch: $branch, content: $content}' > request.json
+          preview_url="https://material-extensions.github.io/svg-pixel-preview/?repo=$GH_REPO&pr=$PR_NUMBER"
+          comments=$(gh pr view "$PR_NUMBER" --json comments --jq '.comments[].body')
 
-          commit_preview() {
-            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/$PREVIEW_FILE" --input request.json --jq '.commit.sha'
-          }
+          if [[ $comments == *"$preview_url"* ]]; then
+            exit 0
+          fi
 
-          for seconds_until_retry in 2 5 10; do
-            if commit_sha=$(commit_preview); then break; fi
-            sleep "$seconds_until_retry"
-          done
-          [[ $commit_sha =~ ^[0-9a-f]{40}$ ]] || commit_sha=$(commit_preview)
+          gh pr comment "$PR_NUMBER" --body "## Preview
 
-          echo "image_url=https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$commit_sha/$PREVIEW_FILE" >> "$GITHUB_OUTPUT"
+          Thank you for creating a pull request. Check your icons with our [**Pixel Perfect Checker**]($preview_url).
 
-      - name: 📃 Generate text
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
-        env:
-          svg_files_count: ${{ needs.render-untrusted-icons.outputs.svg_files_count }}
-          image_url: ${{ steps.upload.outputs.image_url }}
-        with:
-          script: |
-            const iconsCount = parseInt(process.env.svg_files_count);
-            const imageURL = process.env.image_url;
-            const image = `<img src="${imageURL}" alt="Generated preview" />`;
-            const pluralS = iconsCount > 1 ? "s" : "";
-
-            let preview = "";
-
-            if (iconsCount > 10) {
-              preview = `<details><summary>🏞️ <b>Generated preview</b></summary><br/>${image}</details>`;
-            } else {
-              preview = image;
-            }
-
-            const comment = `
-              <!-- Preview generated by GitHub Actions -->
-              ## Preview
-
-              Thank you for creating a pull request. This preview shows you how your icon${pluralS} will look on the different themes:
-
-              ${preview}
-
-              Check how your icon${pluralS} fit${!pluralS ? 's' : ''} in a 16x16 grid with our **Pixel Perfect Checker** by following [this link](https://pixp.pages.dev/material-extensions/vscode-material-icon-theme/pull/${{ github.event.pull_request.number }}).
-
-              You can find more information on how to contribute in the [contribution guidelines](https://github.com/material-extensions/vscode-material-icon-theme/blob/main/CONTRIBUTING.md).
-            `;
-
-            // Write comment to environment variable
-            core.exportVariable('comment', comment);
-
-      - name: 🕵️ Find comment if exists
-        uses: peter-evans/find-comment@b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad # v4.0.0
-        id: find-comment
-        with:
-          issue-number: ${{ github.event.pull_request.number }}
-          comment-author: "github-actions[bot]"
-          body-includes: <!-- Preview generated by GitHub Actions -->
-
-      - name: ✍️ Post or update comment in PR
-        uses: peter-evans/create-or-update-comment@e8674b075228eee787fea43ef493e45ece1004c9 # v5.0.0
-        with:
-          comment-id: ${{ steps.find-comment.outputs.comment-id }}
-          issue-number: ${{ github.event.pull_request.number }}
-          body: |
-            ${{ env.comment }}
-          edit-mode: replace
+          You can find more information on how to contribute in the [contribution guidelines](https://github.com/$GH_REPO/blob/main/CONTRIBUTING.md)."
