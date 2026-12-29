@@ -73,7 +73,6 @@ export const fileIcons: FileIcons = {
         '.jscsrc',
         '.jshintrc',
         'composer.lock',
-        '.jsbeautifyrc',
         '.esformatter',
         'cdp.pid',
         '.whitesource',
@@ -510,6 +509,7 @@ export const fileIcons: FileIcons = {
       fileExtensions: [
         'pdb',
         'sql',
+        'sqlnb',
         'pks',
         'pkb',
         'accdb',
@@ -1171,7 +1171,6 @@ export const fileIcons: FileIcons = {
         'enc',
         'flac',
         'flp',
-        'gp',
         'gsm',
         'it',
         'm3u',
@@ -1226,6 +1225,7 @@ export const fileIcons: FileIcons = {
       },
     },
     { name: 'rust', fileExtensions: ['rs', 'ron'] },
+    { name: 'umlet', fileExtensions: ['uxf'] },
     { name: 'raml', fileExtensions: ['raml'] },
     { name: 'xaml', fileExtensions: ['xaml'], fileNames: ['XamlStyler.json'] },
     { name: 'haskell', fileExtensions: ['hs', 'lhs'] },
@@ -1343,6 +1343,7 @@ export const fileIcons: FileIcons = {
     { name: 'ocaml', fileExtensions: ['ml', 'mli', 'cmx'] },
     { name: 'odin', fileExtensions: ['odin'] },
     { name: 'onnx', fileExtensions: ['onnx'] },
+    { name: 'safetensors', fileExtensions: ['safetensors'] },
     {
       name: 'javascript-map',
       fileExtensions: ['js.map', 'mjs.map', 'cjs.map'],
@@ -1414,13 +1415,16 @@ export const fileIcons: FileIcons = {
     },
     {
       name: 'angular',
-      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       fileNames: [
         'angular-cli.json',
         '.angular-cli.json',
         'angular.json',
         'ng-package.json',
       ],
+    },
+    {
+      name: 'angular',
+      fileExtensions: ['module.ts', 'module.js', 'ng-template'],
       enabledFor: [IconPack.Angular, IconPack.Ngrx],
     },
     {
@@ -1774,6 +1778,7 @@ export const fileIcons: FileIcons = {
         '.env.stg.local',
         '.env.staging.local',
         '.env.test.local',
+        '.env.test.example',
         '.env.uat',
         '.vars',
         '.dev.vars',
@@ -3582,14 +3587,23 @@ export const fileIcons: FileIcons = {
       ],
     },
     { name: 'beancount', fileExtensions: ['beancount', 'bean'] },
+    { name: 'cloudflare', fileNames: ['cloudflare.config.ts'] },
     {
       name: 'wrangler',
-      fileNames: ['wrangler.toml', 'wrangler.json', 'wrangler.jsonc'],
+      fileNames: [
+        'wrangler.toml',
+        'wrangler.json',
+        'wrangler.jsonc',
+        '.wranglerignore',
+      ],
     },
     { name: 'epub', fileExtensions: ['epub'] },
     { name: 'regedit', fileExtensions: ['reg'] },
     { name: 'cline', fileNames: ['.clinerules'] },
-    { name: 'gnuplot', fileExtensions: ['gnu'] },
+    {
+      name: 'gnuplot',
+      fileExtensions: ['gnu', 'gnuplot', 'gp', 'gpi', 'plt', 'plot'],
+    },
     {
       name: 'packship',
       fileNames: [
@@ -3804,5 +3818,21 @@ export const fileIcons: FileIcons = {
       fileNames: ['zizmor.yml', 'zizmor.yaml'],
     },
     { name: 'kelft', fileExtensions: ['kelft'] },
+    {
+      name: 'peg',
+      fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
+    },
+    {
+      name: 'js-beautify',
+      fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
+    },
+    {
+      name: 'mediawiki',
+      fileExtensions: ['mediawiki', 'wikitext'],
+    },
+    {
+      name: 'blood',
+      fileExtensions: ['blood'],
+    },
   ]),
 };
