@@ -10,6 +10,7 @@ export const folderIcons: FolderTheme[] = [
     defaultIcon: { name: 'folder' },
     rootFolder: { name: 'folder-root' },
     icons: [
+      { name: 'folder-swift', folderNames: ['swift'] },
       { name: 'folder-rust', folderNames: ['rust', 'cargo'] },
       {
         name: 'folder-robot',
@@ -76,6 +77,7 @@ export const folderIcons: FolderTheme[] = [
           'screengrabs',
           'pic',
           'pics',
+          'pix',
           'picture',
           'pictures',
           'photo',
@@ -84,6 +86,8 @@ export const folderIcons: FolderTheme[] = [
           'photographs',
           'texture',
           'textures',
+          'cam',
+          'camera',
         ],
       },
       {
@@ -97,7 +101,7 @@ export const folderIcons: FolderTheme[] = [
       { name: 'folder-vite', folderNames: ['vite'] },
       {
         name: 'folder-javascript',
-        folderNames: ['js', 'javascript', 'javascripts', 'cjs', 'mjs'],
+        folderNames: ['js', 'javascript', 'javascripts', 'cjs', 'mjs', 'amd'],
       },
       { name: 'folder-json', folderNames: ['json', 'jsons', 'jsonc', 'jsonl'] },
       {
@@ -1411,6 +1415,7 @@ export const folderIcons: FolderTheme[] = [
         name: 'folder-postman',
         folderNames: ['postman'],
       },
+      { name: 'folder-bruno', folderNames: ['bruno'] },
       {
         name: 'folder-skills',
         folderNames: ['skill', 'skills'],
