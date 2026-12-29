@@ -111,6 +111,22 @@ describe('file icons', () => {
     expect(iconDefinitions).toStrictEqual(expectedManifest);
   });
 
+  it('should map Renovate config files with .json5 and .jsonc', () => {
+    const manifest = loadFileIconDefinitions(
+      themeFileIcons,
+      config,
+      createEmptyManifest()
+    );
+
+    for (const fileName of [
+      '.renovaterc.json5',
+      '.renovaterc.jsonc',
+      'renovate.jsonc',
+    ]) {
+      expect(manifest.fileNames?.[fileName]).toBe('renovate');
+    }
+  });
+
   it.each(['', IconPack.React, IconPack.Angular, IconPack.Ngrx] as const)(
     'should always map Angular filenames with active icon pack "%s"',
     (activeIconPack) => {
