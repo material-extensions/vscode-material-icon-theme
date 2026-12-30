@@ -5,6 +5,7 @@ Glad you're here and interested in expanding this project 🎉 In order to make 
 <!-- TOC -->
 
 - [How to contribute](#how-to-contribute)
+  - [Which icons do we accept?](#which-icons-do-we-accept)
   - [Icon Requests](#icon-requests)
   - [Add new icons](#add-new-icons)
   - [Conventional Pull Request Titles](#conventional-pull-request-titles)
@@ -35,6 +36,18 @@ Glad you're here and interested in expanding this project 🎉 In order to make 
     - [Enable logging](#enable-logging)
 
 <!-- /TOC -->
+
+## Which icons do we accept?
+
+Every icon is shipped to every user of this extension, so it needs to be useful to a broad audience. We therefore only add icons for languages, tools and file types with meaningful adoption. Brand-new or personal projects with little community usage will usually not be accepted.
+
+Every icon request and every pull request adding a new icon **must include a reference**, such as the official website or repository. We look at signals such as:
+
+- Activity and popularity of the repository (stars, contributors, recent commits)
+- Downloads on package registries or marketplaces
+- Official documentation and use beyond the author's own projects
+
+There is no fixed threshold and no single signal is decisive. The maintainers make the final call.
 
 ## Icon Requests
 
@@ -146,6 +159,8 @@ Of course, there is also the possibility to add existing SVGs. Mostly, however, 
 
 - [Material Design Icons](https://pictogrammers.com/library/mdi/)
 - [Material Symbols](https://fonts.google.com/icons)
+
+You can use other sources if needed. For example, the icon for a language, tool or framework is often based on its official logo, adapted to fit the guidelines on this page. Make sure the license or brand guidelines of the source allow this.
 
 ### Use Material Design colors
 
@@ -492,7 +507,7 @@ This will result in the following:
 
 This project offers translations into different languages. If you notice an error here, please help to fix it. You can do this as follows:
 
-- Create or edit the translations in the `src/i18n` directory.
+- Create or edit the translations in the `src/core/i18n` directory.
 - Create or edit the `package.nls.*.json` files in the root folder
 
 ## Debug extension locally

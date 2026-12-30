@@ -328,6 +328,8 @@ Press `Ctrl-Shift-P` to open the command palette and type `Material Icons`.
 - [Material Design Icons](https://pictogrammers.com/library/mdi/)
 - [Material Symbols](https://fonts.google.com/icons)
 
+Some icons come from other sources, such as the official logo of a language, tool or framework.
+
 ## Contributors
 
 Thank you to all our amazing contributors!
