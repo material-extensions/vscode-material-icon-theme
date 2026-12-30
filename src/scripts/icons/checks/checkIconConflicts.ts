@@ -73,6 +73,7 @@ export const check = async () => {
       languageIcons.map((icon) => ({
         name: icon.name,
         definitions: icon.ids,
+        enabledFor: icon.enabledFor,
       }))
     ),
   };

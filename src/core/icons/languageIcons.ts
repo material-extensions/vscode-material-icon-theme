@@ -1,3 +1,4 @@
+import { IconPack } from '../models/icons/iconPack';
 import type { LanguageIcon } from '../models/icons/languages/languageIdentifier';
 
 /**
@@ -75,7 +76,12 @@ export const languageIcons: LanguageIcon[] = [
   { name: 'php_elephant', ids: [] },
   { name: 'php_elephant_pink', ids: [] },
   { name: 'hack', ids: ['hack'] },
-  { name: 'react', ids: ['javascriptreact'] },
+  { name: 'jsx', ids: ['javascriptreact'] },
+  {
+    name: 'react',
+    ids: ['javascriptreact'],
+    enabledFor: [IconPack.React, IconPack.Redux],
+  },
   { name: 'mjml', ids: ['mjml'] },
   { name: 'processing', ids: ['processing'] },
   { name: 'hcl', ids: ['hcl'] },
@@ -153,7 +159,12 @@ export const languageIcons: LanguageIcon[] = [
   { name: 'lock', ids: ['ssh_config'] },
   { name: 'svg', ids: ['svg'] },
   { name: 'swift', ids: ['swift'] },
-  { name: 'react_ts', ids: ['typescriptreact'] },
+  { name: 'tsx', ids: ['typescriptreact'] },
+  {
+    name: 'react_ts',
+    ids: ['typescriptreact'],
+    enabledFor: [IconPack.React, IconPack.Redux],
+  },
   { name: 'search', ids: ['search-result'] },
   { name: 'minecraft', ids: ['mcfunction'] },
   { name: 'rescript', ids: ['rescript'] },

@@ -308,8 +308,18 @@ export const fileIcons: FileIcons = {
       fileExtensions: ['esx', 'mjs', 'js', 'cjs', 'es6', 'pac'],
       fileNames: ['jakefile'],
     },
-    { name: 'react', fileExtensions: ['jsx'] },
-    { name: 'react_ts', fileExtensions: ['tsx'] },
+    { name: 'jsx', fileExtensions: ['jsx'] },
+    { name: 'tsx', fileExtensions: ['tsx'] },
+    {
+      name: 'react',
+      fileExtensions: ['jsx'],
+      enabledFor: [IconPack.React, IconPack.Redux],
+    },
+    {
+      name: 'react_ts',
+      fileExtensions: ['tsx'],
+      enabledFor: [IconPack.React, IconPack.Redux],
+    },
     {
       name: 'rocket',
       fileNames: [
