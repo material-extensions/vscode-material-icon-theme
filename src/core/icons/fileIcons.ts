@@ -2033,9 +2033,12 @@ export const fileIcons: FileIcons = {
       fileNames: [
         '.renovaterc',
         '.renovaterc.json',
+        '.renovaterc.json5',
+        '.renovaterc.jsonc',
         'renovate-config.json',
         'renovate.json',
         'renovate.json5',
+        'renovate.jsonc',
       ],
     },
     { name: 'apollo', fileNames: ['apollo.config.js'] },
