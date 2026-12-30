@@ -160,6 +160,8 @@ Of course, there is also the possibility to add existing SVGs. Mostly, however, 
 - [Material Design Icons](https://pictogrammers.com/library/mdi/)
 - [Material Symbols](https://fonts.google.com/icons)
 
+You can use other sources if needed. For example, the icon for a language, tool or framework is often based on its official logo, adapted to fit the guidelines on this page. Make sure the license or brand guidelines of the source allow this.
+
 ### Use Material Design colors
 
 An important success factor of this icon extension is the fact that all colors fit together harmoniously. This is due to the fact that all icons exist only from colors of the [Material Design color palette](https://material.io/design/color/the-color-system.html#tools-for-picking-colors). This creates nice contrasts and the icons are easily recognizable.
