@@ -31,6 +31,7 @@
   "configuration.activeIconPack.angular_ngrx": "Angular மற்றும் ngrx-க்கான ஐகான்கள்.",
   "configuration.activeIconPack.react": "React-க்கான ஐகான்கள்.",
   "configuration.activeIconPack.react_redux": "React மற்றும் Redux-க்கான ஐகான்கள்.",
+  "configuration.activeIconPack.remix": "Remix-க்கான ஐகான்கள்.",
   "configuration.activeIconPack.roblox": "Roblox-க்கான ஐகான்கள்.",
   "configuration.activeIconPack.qwik": "Qwik-க்கான ஐகான்கள்.",
   "configuration.activeIconPack.vue": "Vue-க்கான ஐகான்கள்.",

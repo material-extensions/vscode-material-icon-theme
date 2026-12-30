@@ -1575,6 +1575,12 @@ export const fileIcons: FileIcons = {
       light: true,
     },
     {
+      name: 'remix',
+      fileExtensions: ['jsx', 'tsx'],
+      light: true,
+      enabledFor: [IconPack.Remix],
+    },
+    {
       name: 'terraform',
       fileExtensions: [
         'tf',

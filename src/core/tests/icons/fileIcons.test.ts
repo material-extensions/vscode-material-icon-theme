@@ -143,6 +143,33 @@ describe('file icons', () => {
     }
   );
 
+  it.each(['', IconPack.React, IconPack.Remix] as const)(
+    'should map jsx and tsx to Remix only when Remix icon pack is active ("%s")',
+    (activeIconPack) => {
+      config.activeIconPack = activeIconPack;
+      const manifest = loadFileIconDefinitions(
+        themeFileIcons,
+        config,
+        createEmptyManifest()
+      );
+
+      for (const fileName of ['remix.config.js', 'remix.config.ts']) {
+        expect(manifest.fileNames?.[fileName]).toBe('remix');
+        expect(manifest.light?.fileNames?.[fileName]).toBe('remix_light');
+      }
+
+      if (activeIconPack === IconPack.Remix) {
+        expect(manifest.fileExtensions?.jsx).toBe('remix');
+        expect(manifest.fileExtensions?.tsx).toBe('remix');
+        expect(manifest.light?.fileExtensions?.jsx).toBe('remix_light');
+        expect(manifest.light?.fileExtensions?.tsx).toBe('remix_light');
+      } else {
+        expect(manifest.fileExtensions?.jsx).toBe('react');
+        expect(manifest.fileExtensions?.tsx).toBe('react_ts');
+      }
+    }
+  );
+
   it('should configure custom icon associations', () => {
     const fileIcons: FileIcons = {
       defaultIcon: { name: 'file' },
