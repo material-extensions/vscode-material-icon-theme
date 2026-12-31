@@ -112,7 +112,10 @@ const getFileIconBaseData = (
     manifest.iconDefinitions?.[`${cloneOpts.base}${lightColorFileEnding}`]
       ?.iconPath;
 
-  if (cloneOpts.lightColor && !light) {
+  // a light clone is only created if a light color is provided
+  if (!cloneOpts.lightColor) {
+    light = undefined;
+  } else if (!light) {
     // the original icon does not have a light version, so we re-use the base
     light = base;
   }
@@ -201,7 +204,11 @@ const getFolderIconBaseData = (
       path: resolvePath(open),
     });
 
-    if (clone.lightColor && (!light || !lightOpen)) {
+    // light clones are only created if a light color is provided
+    if (!clone.lightColor) {
+      light = undefined;
+      lightOpen = undefined;
+    } else if (!light || !lightOpen) {
       // the original icon does not have a light version, so we re-use the base icons
       light = base;
       lightOpen = open;

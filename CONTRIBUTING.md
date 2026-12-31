@@ -460,6 +460,21 @@ You might have noticed that we are using aliases for the colors. These aliases c
 
 You can find a list of all available color aliases in the [materialPalette.ts](https://github.com/material-extensions/vscode-material-icon-theme/blob/main/src/core/generator/clones/utils/color/materialPalette.ts) file.
 
+#### Light themes for cloned icons
+
+A clone only needs a separate light variant if its `color` doesn't have enough contrast on light backgrounds. In that case, set both `light: true` and `lightColor`:
+
+```ts
+{
+  name: 'sample',
+  clone: { base: 'rust', color: 'gray-300', lightColor: 'gray-800' },
+  light: true,
+  fileNames: ['sample.txt'],
+}
+```
+
+Otherwise, omit both. `color` is then used for dark and light themes, even if the base icon has `light: true`.
+
 #### Preventing recoloring in cloned icons
 
 When cloning icons, recoloring works by replacing each color attribute in each path/shape of the SVG with a new color, which is determined by the selected color in the configuration.
