@@ -73,7 +73,6 @@ export const fileIcons: FileIcons = {
         '.jscsrc',
         '.jshintrc',
         'composer.lock',
-        '.jsbeautifyrc',
         '.esformatter',
         'cdp.pid',
         '.whitesource',
@@ -1226,6 +1225,7 @@ export const fileIcons: FileIcons = {
       },
     },
     { name: 'rust', fileExtensions: ['rs', 'ron'] },
+    { name: 'umlet', fileExtensions: ['uxf'] },
     { name: 'raml', fileExtensions: ['raml'] },
     { name: 'xaml', fileExtensions: ['xaml'], fileNames: ['XamlStyler.json'] },
     { name: 'haskell', fileExtensions: ['hs', 'lhs'] },
@@ -2033,9 +2033,12 @@ export const fileIcons: FileIcons = {
       fileNames: [
         '.renovaterc',
         '.renovaterc.json',
+        '.renovaterc.json5',
+        '.renovaterc.jsonc',
         'renovate-config.json',
         'renovate.json',
         'renovate.json5',
+        'renovate.jsonc',
       ],
     },
     { name: 'apollo', fileNames: ['apollo.config.js'] },
@@ -2212,7 +2215,10 @@ export const fileIcons: FileIcons = {
       fileNames: ['makefile', 'gnumakefile', 'kbuild'],
     },
     { name: 'foxpro', fileExtensions: ['fxp', 'prg'] },
-    { name: 'i18n', fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf'] },
+    {
+      name: 'i18n',
+      fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf', 'xcstrings'],
+    },
     { name: 'webassembly', fileExtensions: ['wat', 'wasm'] },
     {
       name: 'semantic-release',
@@ -3820,6 +3826,10 @@ export const fileIcons: FileIcons = {
     {
       name: 'peg',
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
+    },
+    {
+      name: 'js-beautify',
+      fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
     },
     {
       name: 'mediawiki',
