@@ -1,5 +1,70 @@
 # Changelog
 
+## v5.42.0
+
+[compare changes](https://github.com/material-extensions/vscode-material-icon-theme/compare/v5.41.0...v5.42.0)
+
+### Enhancements
+
+- Translate custom icon clone settings into Simplified Chinese ([#3681](https://github.com/material-extensions/vscode-material-icon-theme/pull/3681))
+- Complete the Korean translation ([#3683](https://github.com/material-extensions/vscode-material-icon-theme/pull/3683))
+- Add pix to images folder icon ([#3694](https://github.com/material-extensions/vscode-material-icon-theme/pull/3694))
+- Add amd to javascript folder icon ([#3695](https://github.com/material-extensions/vscode-material-icon-theme/pull/3695))
+- Add Tamil translation support and update contributing guidelines ([#3696](https://github.com/material-extensions/vscode-material-icon-theme/pull/3696))
+- Add cloudflare file icon ([#3699](https://github.com/material-extensions/vscode-material-icon-theme/pull/3699))
+- Add MediaWiki icon and languages ([#3689](https://github.com/material-extensions/vscode-material-icon-theme/pull/3689))
+- Add icon for Blood language ([#3704](https://github.com/material-extensions/vscode-material-icon-theme/pull/3704))
+- Add icon for umlet file [uxf] ([#3639](https://github.com/material-extensions/vscode-material-icon-theme/pull/3639))
+- Add JS Beautify icon for `.jsbeautifyrc` ([#3688](https://github.com/material-extensions/vscode-material-icon-theme/pull/3688))
+- Map Xcode String Catalogs to the i18n icon ([#3714](https://github.com/material-extensions/vscode-material-icon-theme/pull/3714))
+- Add Vite folder icon ([#3647](https://github.com/material-extensions/vscode-material-icon-theme/pull/3647))
+- Make light variants of icon clones optional ([6ac120bb](https://github.com/material-extensions/vscode-material-icon-theme/commit/6ac120bb84c290fc952835e64a623ec0d21c1595))
+
+### Fixes
+
+- Update dependencies ([8d12ab25](https://github.com/material-extensions/vscode-material-icon-theme/commit/8d12ab25bf8ba6ba0de82496c8e0462f3538875c))
+- Color check script works on windows ([d5c82fec](https://github.com/material-extensions/vscode-material-icon-theme/commit/d5c82fec8c4288515f09b3219e14d4b0dd2850b6))
+- Update dependencies ([1db3c7f4](https://github.com/material-extensions/vscode-material-icon-theme/commit/1db3c7f4a0fa17b3b7ab7af45e483209afe6a6a7))
+- Update dependencies ([6e27dfdd](https://github.com/material-extensions/vscode-material-icon-theme/commit/6e27dfdd1f9ac468c2217ab92aced57d473d307e))
+- **ci:** Update version of icon review ([2ed124a1](https://github.com/material-extensions/vscode-material-icon-theme/commit/2ed124a14b812365e1d2176f4f944de78230c728))
+- Regenerate icons after reinstall ([9f097f95](https://github.com/material-extensions/vscode-material-icon-theme/commit/9f097f9532ecc791e2572943c7dac6e5c92041bb))
+- Map .renovaterc.json5, .renovaterc.jsonc and renovate.jsonc to the Renovate icon ([#3716](https://github.com/material-extensions/vscode-material-icon-theme/pull/3716))
+
+### Documentation
+
+- Update the contributing guidelines ([5e6a5bd7](https://github.com/material-extensions/vscode-material-icon-theme/commit/5e6a5bd71248969cb0d8e43a8bead1a79548ddd5))
+- Propose new-icon contribution skill ([#3650](https://github.com/material-extensions/vscode-material-icon-theme/pull/3650))
+- Note that icons can come from other sources ([#3715](https://github.com/material-extensions/vscode-material-icon-theme/pull/3715))
+
+### CI
+
+- Fix and harden icon review workflow ([ceee5b04](https://github.com/material-extensions/vscode-material-icon-theme/commit/ceee5b04048de05af5b6d3ac86cc623aa886c153))
+- Store icon previews on a branch ([8b6e861b](https://github.com/material-extensions/vscode-material-icon-theme/commit/8b6e861b3a3368653a24255da9c8d38e2eef08a1))
+- Replace icon preview image with a preview link ([fafb5f66](https://github.com/material-extensions/vscode-material-icon-theme/commit/fafb5f66110b9a0a6cd22b23b6ee0bbd4ae249bc))
+
+### Chores
+
+- **deps:** Update actions/setup-node action to v7.2.0 ([#3679](https://github.com/material-extensions/vscode-material-icon-theme/pull/3679))
+- **deps:** Update github actions workflows ([#3686](https://github.com/material-extensions/vscode-material-icon-theme/pull/3686))
+- **deps:** Update dependency changelog-machine to v2.1.1 ([#3710](https://github.com/material-extensions/vscode-material-icon-theme/pull/3710))
+
+### Contributors
+
+- AFCMS ([@AFCMS](https://github.com/AFCMS))
+- CokeRoach ([@CokeRoach](https://github.com/CokeRoach))
+- Fatih ([@Dyrean](https://github.com/Dyrean))
+- Felix Wang ([@felix-windsor](https://github.com/felix-windsor))
+- Naavya Vig ([@NaavyaV](https://github.com/NaavyaV))
+- Nicolas Vero ([@NicolasVero](https://github.com/NicolasVero))
+- Philipp Kief ([@PKief](https://github.com/PKief))
+- RangS ([@RangS-1](https://github.com/RangS-1))
+- Raphaël Balet ([@rbalet](https://github.com/rbalet))
+- SIVA RAJA S ([@SIVA-RAJA](https://github.com/SIVA-RAJA))
+- TyronXBL ([@TyronXBL](https://github.com/TyronXBL))
+- ZM ([@zm-develops](https://github.com/zm-develops))
+- lorypelli ([@lorypelli](https://github.com/lorypelli))
+- renovate\[bot\] ([@renovate\[bot\]](https://github.com/apps/renovate))
+
 ## v5.41.0
 
 [compare changes](https://github.com/material-extensions/vscode-material-icon-theme/compare/v5.40.0...v5.41.0)
