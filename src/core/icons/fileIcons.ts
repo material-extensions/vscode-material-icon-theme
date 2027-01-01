@@ -934,6 +934,7 @@ export const fileIcons: FileIcons = {
         '.swift-version',
         '.swiftformat',
         '.xcode-version',
+        'package.resolved',
       ],
     },
     { name: 'arduino', fileExtensions: ['ino'] },
