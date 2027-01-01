@@ -1575,9 +1575,25 @@ export const fileIcons: FileIcons = {
       light: true,
     },
     {
-      name: 'remix',
-      fileExtensions: ['jsx', 'tsx'],
+      name: 'remix_js',
+      fileExtensions: ['jsx'],
       light: true,
+      clone: {
+        base: 'remix',
+        color: '#ffca28',
+        lightColor: '#ffa000',
+      },
+      enabledFor: [IconPack.Remix],
+    },
+    {
+      name: 'remix_ts',
+      fileExtensions: ['tsx'],
+      light: true,
+      clone: {
+        base: 'remix',
+        color: '#0288d1',
+        lightColor: '#0277bd',
+      },
       enabledFor: [IconPack.Remix],
     },
     {
