@@ -7,6 +7,7 @@ export enum IconPack {
   Ngrx = 'angular_ngrx',
   React = 'react',
   Redux = 'react_redux',
+  Remix = 'remix',
   Roblox = 'roblox',
   Qwik = 'qwik',
   Vue = 'vue',
