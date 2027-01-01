@@ -2236,6 +2236,7 @@ export const fileIcons: FileIcons = {
     { name: 'mdx', fileExtensions: ['mdx'] },
     { name: 'mdsvex', fileExtensions: ['svx'] },
     { name: 'ballerina', fileExtensions: ['bal', 'balx'] },
+    { name: 'basilisco', fileExtensions: ['bsk'] },
     { name: 'racket', fileExtensions: ['rkt'] },
     {
       name: 'bazel',
