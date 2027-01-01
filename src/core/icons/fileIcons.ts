@@ -3828,6 +3828,16 @@ export const fileIcons: FileIcons = {
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
     },
     {
+      name: 'crowdin',
+      fileNames: [
+        'crowdin.yml',
+        'crowdin.yaml',
+        '.crowdin.yml',
+        '.crowdin.yaml',
+      ],
+      light: true,
+    },
+    {
       name: 'js-beautify',
       fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
     },
