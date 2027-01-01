@@ -936,6 +936,7 @@ export const fileIcons: FileIcons = {
         '.xcode-version',
       ],
     },
+    { name: 'skip', fileNames: ['skip.env'] },
     { name: 'arduino', fileExtensions: ['ino'] },
     {
       name: 'docker',
