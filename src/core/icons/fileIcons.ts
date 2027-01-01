@@ -2055,9 +2055,12 @@ export const fileIcons: FileIcons = {
       fileNames: [
         '.renovaterc',
         '.renovaterc.json',
+        '.renovaterc.json5',
+        '.renovaterc.jsonc',
         'renovate-config.json',
         'renovate.json',
         'renovate.json5',
+        'renovate.jsonc',
       ],
     },
     { name: 'apollo', fileNames: ['apollo.config.js'] },
@@ -2234,7 +2237,10 @@ export const fileIcons: FileIcons = {
       fileNames: ['makefile', 'gnumakefile', 'kbuild'],
     },
     { name: 'foxpro', fileExtensions: ['fxp', 'prg'] },
-    { name: 'i18n', fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf'] },
+    {
+      name: 'i18n',
+      fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf', 'xcstrings'],
+    },
     { name: 'webassembly', fileExtensions: ['wat', 'wasm'] },
     {
       name: 'semantic-release',
