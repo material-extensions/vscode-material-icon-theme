@@ -31,6 +31,7 @@
   "configuration.activeIconPack.angular_ngrx": "Icone per Angular e ngrx.",
   "configuration.activeIconPack.react": "Icone per React.",
   "configuration.activeIconPack.react_redux": "Icone per React e Redux.",
+  "configuration.activeIconPack.remix": "Icone per Remix.",
   "configuration.activeIconPack.roblox": "Icone per Roblox.",
   "configuration.activeIconPack.qwik": "Icone per Qwik.",
   "configuration.activeIconPack.vue": "Icone per Vue.",

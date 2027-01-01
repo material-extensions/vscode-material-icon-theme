@@ -197,25 +197,38 @@ const createIconClone = async (
         iconPath: clone.inConfigPath,
       };
 
-      if (isFolder(iconClone)) {
-        assignFolderNames(
-          iconClone.folderNames,
-          clone.variant,
-          clonesManifest,
-          clone.name,
-          false
+      // without a light color, the dark clone is also used for light themes.
+      // This has to be assigned explicitly to override existing light icons.
+      const variants = [clone.variant];
+      if (!iconClone.lightColor) {
+        variants.push(
+          clone.variant === Variant.Open ? Variant.LightOpen : Variant.Light
         );
-        assignFolderNames(
-          iconClone.rootFolderNames,
-          clone.variant,
-          clonesManifest,
-          clone.name,
-          true
-        );
-      } else if (isLanguage(iconClone)) {
-        assignLanguageIds(iconClone, clone, clonesManifest);
-      } else {
-        assignFileNamesAndFileExtensions(iconClone, clone, clonesManifest);
+      }
+
+      for (const variant of variants) {
+        const target = { ...clone, variant };
+
+        if (isFolder(iconClone)) {
+          assignFolderNames(
+            iconClone.folderNames,
+            variant,
+            clonesManifest,
+            clone.name,
+            false
+          );
+          assignFolderNames(
+            iconClone.rootFolderNames,
+            variant,
+            clonesManifest,
+            clone.name,
+            true
+          );
+        } else if (isLanguage(iconClone)) {
+          assignLanguageIds(iconClone, target, clonesManifest);
+        } else {
+          assignFileNamesAndFileExtensions(iconClone, target, clonesManifest);
+        }
       }
     } catch (error) {
       logger.error(error);

@@ -31,6 +31,7 @@
   "configuration.activeIconPack.angular_ngrx": "Angular 和 ngrx 的圖示。",
   "configuration.activeIconPack.react": "React 的圖示。",
   "configuration.activeIconPack.react_redux": "React 和 Redux 的圖示。",
+  "configuration.activeIconPack.remix": "Remix 的圖示。",
   "configuration.activeIconPack.roblox": "Roblox 的圖示。",
   "configuration.activeIconPack.qwik": "Qwik 的圖示。",
   "configuration.activeIconPack.vue": "Vue 的圖示。",

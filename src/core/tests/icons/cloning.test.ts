@@ -158,6 +158,7 @@ describe('cloning: icon cloning', () => {
           name: 'foo',
           base: 'base2',
           color: 'green-500',
+          lightColor: 'green-100',
           fileExtensions: ['bar'],
           fileNames: ['file.xyz'],
         };
@@ -186,7 +187,7 @@ describe('cloning: icon cloning', () => {
               type: Type.File,
               variant: Variant.Light,
             },
-            color: 'green-500',
+            color: 'green-100',
             inConfigPath: `${iconFolderPath}${subFolder}foo${lightColorFileEnding}${hash}${ext}`,
             name: `foo${lightColorFileEnding}`,
             path: resolvePath(
@@ -304,6 +305,7 @@ describe('cloning: icon cloning', () => {
           name: 'foo',
           base: 'folder-base2',
           color: 'green-500',
+          lightColor: 'green-100',
           folderNames: ['bar'],
           rootFolderNames: ['baz'],
         };
@@ -351,7 +353,7 @@ describe('cloning: icon cloning', () => {
               type: Type.Folder,
               variant: Variant.Light,
             },
-            color: 'green-500',
+            color: 'green-100',
             inConfigPath: `${iconFolderPath}${subFolder}folder-foo${lightColorFileEnding}${hash}${ext}`,
             name: `folder-foo${lightColorFileEnding}`,
             path: resolvePath(
@@ -368,7 +370,7 @@ describe('cloning: icon cloning', () => {
               type: Type.Folder,
               variant: Variant.LightOpen,
             },
-            color: 'green-500',
+            color: 'green-100',
             inConfigPath: `${iconFolderPath}${subFolder}folder-foo${openedFolder}${lightColorFileEnding}${hash}${ext}`,
             name: `folder-foo${openedFolder}${lightColorFileEnding}`,
             path: resolvePath(
@@ -506,6 +508,7 @@ describe('cloning: icon cloning', () => {
           name: 'foo',
           base: 'base2',
           color: 'green-500',
+          lightColor: 'green-100',
           ids: ['bar'],
         };
 
@@ -533,7 +536,7 @@ describe('cloning: icon cloning', () => {
               type: Type.File,
               variant: Variant.Light,
             },
-            color: 'green-500',
+            color: 'green-100',
             inConfigPath: `${iconFolderPath}${subFolder}foo${lightColorFileEnding}${hash}${ext}`,
             name: `foo${lightColorFileEnding}`,
             path: resolvePath(

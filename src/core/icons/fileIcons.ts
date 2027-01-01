@@ -1576,6 +1576,28 @@ export const fileIcons: FileIcons = {
       light: true,
     },
     {
+      name: 'remix_js',
+      fileExtensions: ['jsx'],
+      light: true,
+      clone: {
+        base: 'remix',
+        color: '#ffca28',
+        lightColor: '#ffa000',
+      },
+      enabledFor: [IconPack.Remix],
+    },
+    {
+      name: 'remix_ts',
+      fileExtensions: ['tsx'],
+      light: true,
+      clone: {
+        base: 'remix',
+        color: '#0288d1',
+        lightColor: '#0277bd',
+      },
+      enabledFor: [IconPack.Remix],
+    },
+    {
       name: 'terraform',
       fileExtensions: [
         'tf',
@@ -2034,9 +2056,12 @@ export const fileIcons: FileIcons = {
       fileNames: [
         '.renovaterc',
         '.renovaterc.json',
+        '.renovaterc.json5',
+        '.renovaterc.jsonc',
         'renovate-config.json',
         'renovate.json',
         'renovate.json5',
+        'renovate.jsonc',
       ],
     },
     { name: 'apollo', fileNames: ['apollo.config.js'] },
@@ -2213,7 +2238,10 @@ export const fileIcons: FileIcons = {
       fileNames: ['makefile', 'gnumakefile', 'kbuild'],
     },
     { name: 'foxpro', fileExtensions: ['fxp', 'prg'] },
-    { name: 'i18n', fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf'] },
+    {
+      name: 'i18n',
+      fileExtensions: ['pot', 'po', 'mo', 'lang', 'xlf', 'xcstrings'],
+    },
     { name: 'webassembly', fileExtensions: ['wat', 'wasm'] },
     {
       name: 'semantic-release',

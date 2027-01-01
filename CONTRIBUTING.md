@@ -160,6 +160,8 @@ Of course, there is also the possibility to add existing SVGs. Mostly, however, 
 - [Material Design Icons](https://pictogrammers.com/library/mdi/)
 - [Material Symbols](https://fonts.google.com/icons)
 
+You can use other sources if needed. For example, the icon for a language, tool or framework is often based on its official logo, adapted to fit the guidelines on this page. Make sure the license or brand guidelines of the source allow this.
+
 ### Use Material Design colors
 
 An important success factor of this icon extension is the fact that all colors fit together harmoniously. This is due to the fact that all icons exist only from colors of the [Material Design color palette](https://material.io/design/color/the-color-system.html#tools-for-picking-colors). This creates nice contrasts and the icons are easily recognizable.
@@ -457,6 +459,21 @@ The same technique can be applied to folder icons using the `clone` attribute in
 You might have noticed that we are using aliases for the colors. These aliases correspond to the Material Design color palette.
 
 You can find a list of all available color aliases in the [materialPalette.ts](https://github.com/material-extensions/vscode-material-icon-theme/blob/main/src/core/generator/clones/utils/color/materialPalette.ts) file.
+
+#### Light themes for cloned icons
+
+A clone only needs a separate light variant if its `color` doesn't have enough contrast on light backgrounds. In that case, set both `light: true` and `lightColor`:
+
+```ts
+{
+  name: 'sample',
+  clone: { base: 'rust', color: 'gray-300', lightColor: 'gray-800' },
+  light: true,
+  fileNames: ['sample.txt'],
+}
+```
+
+Otherwise, omit both. `color` is then used for dark and light themes, even if the base icon has `light: true`.
 
 #### Preventing recoloring in cloned icons
 
