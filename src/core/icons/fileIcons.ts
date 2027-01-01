@@ -3828,6 +3828,11 @@ export const fileIcons: FileIcons = {
       fileExtensions: ['peg', 'cleanpeg', 'pegjs', 'pest', 'gram'],
     },
     {
+      name: 'mergify',
+      fileNames: ['.mergify.yml', '.mergify/config.yml', '.github/mergify.yml'],
+      light: true,
+    },
+    {
       name: 'js-beautify',
       fileNames: ['.jsbeautifyrc', 'jsbeautifyrc'],
     },
