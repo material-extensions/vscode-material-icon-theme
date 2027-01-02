@@ -2940,7 +2940,15 @@ export const fileIcons: FileIcons = {
     },
     {
       name: 'maven',
-      fileNames: ['maven.config', 'jvm.config', 'pom.xml'],
+      fileNames: [
+        'maven.config',
+        'jvm.config',
+        'pom.xml',
+        '.mvn/extensions.xml',
+        'mvnw',
+        'mvnw.cmd',
+        'maven-wrapper.properties',
+      ],
     },
     { name: 'ada', fileExtensions: ['ada', 'adb', 'ads', 'ali'] },
     {
